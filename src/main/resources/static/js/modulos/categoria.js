@@ -1,4 +1,3 @@
-// Carga los datos de la categoría en el modal Agregar o Editar
 document.addEventListener('DOMContentLoaded', function () {
     const modal = document.getElementById('categoriaModal');
     if (!modal) {
@@ -34,7 +33,6 @@ document.addEventListener('DOMContentLoaded', function () {
             return;
         }
         const modo = button.getAttribute('data-modo');
-        // Se limpia cualquier información de una apertura anterior
         form.reset();
         id.value = '';
         rutaImagen.value = '';
@@ -50,7 +48,6 @@ document.addEventListener('DOMContentLoaded', function () {
             mostrarPreviewActual(rutaImagen.value);
             header.classList.add('bg-warning');
         } else {
-            // Una categoría nueva inicia activa
             activo.checked = true;
             header.classList.add('bg-info','text-white');
         }

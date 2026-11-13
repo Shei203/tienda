@@ -1,4 +1,3 @@
-// Carga los datos de la categoría en el modal Agregar o Editar
 document.addEventListener('DOMContentLoaded', function () {
     const modal =document.getElementById('productoModal');
     if (!modal) {
@@ -43,7 +42,6 @@ document.addEventListener('DOMContentLoaded', function () {
             return;
         }
         const modo =button.getAttribute('data-modo');
-        // Limpia información de una apertura anterior
         form.reset();
         id.value = '';
         rutaImagen.value = '';
@@ -63,9 +61,7 @@ document.addEventListener('DOMContentLoaded', function () {
             mostrarPreviewActual(rutaImagen.value);
             header.classList.add('bg-warning');
         } else {
-            // Producto nuevo inicia activo
             activo.checked = true;
-            // Selecciona la primera categoría disponible
             if (categoria.options.length > 0) {
                 categoria.selectedIndex = 0;
             }
